@@ -1,16 +1,45 @@
-# React + Vite
+#  Basket – Modern React E-Commerce Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Basket is a fully responsive and feature-rich E-Commerce application built with **React**, **Vite**, and **Tailwind CSS**.  
+The project focuses on clean architecture, optimized data handling, and an interactive user experience.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+##  Tech Stack
 
-## React Compiler
+**Frontend Framework**
+- React (with modern hooks and component patterns)
+- Vite (for fast development and optimized builds)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**UI & Styling**
+- Tailwind CSS
+- Heroicons / Lucide React
+- Swiper.js
+- clsx + class-variance-authority
+- tailwind-merge
 
-## Expanding the ESLint configuration
+**State & Data Management**
+- Axios (API requests)
+- React Query (server state caching & synchronization)
+- React Hook Form (form handling & validation)
+- React Router DOM (routing)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Developer Tools**
+- ESLint + Prettier
+- Vite plugin for React
+- TypeScript type definitions (React / React DOM)
+
+---
+
+##  Features
+
+- Fully responsive, modern UI  
+- Product search and category filtering  
+- Add-to-cart and wishlist functionality  
+- Product sliders and interactive components using Swiper  
+- Cached and optimized API calls via React Query  
+- Client-side routing for a smooth user experience  
+- Clean, maintainable folder structure and reusable components  
+
+
+
